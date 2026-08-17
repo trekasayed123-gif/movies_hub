@@ -1,0 +1,14 @@
+# Add these under `dependencies:` in the project's real pubspec.yaml
+# then run: flutter pub get
+
+dependencies:
+  flutter_bloc: ^8.1.6      # Cubit/BLoC state management
+  dio: ^5.7.0                # HTTP client
+  equatable: ^2.0.5          # value equality for entities/states
+  dartz: ^0.10.1              # Either<Failure, T> for error handling
+  get_it: ^7.7.0              # dependency injection / service locator
+  connectivity_plus: ^6.0.5   # network status check
+  go_router: ^14.2.0          # navigation
+  cached_network_image: ^3.4.1 # movie posters
+  hive: ^2.2.3                 # local storage for Watchlist feature
+  hive_flutter: ^1.1.0
